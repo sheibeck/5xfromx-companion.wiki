@@ -62,11 +62,11 @@ You can use markdown to add rich context and formatting to your campaign logs an
 **1. Create a Campaign**  
 Choose your system, name your campaign, and start logging turns.
 
-**2. Add Campaign Turns**  
-Use markdown templates to record mission details, battle outcomes, and character developments.
+**2. Track Characters**  
+Build and manage your warband with flexible character templates using markdown. Upload a picture of your character's mini so you can track them at the table.
 
-**3. Track Characters**  
-Build and manage your warband with flexible character cards and stat fields.
+**3. Add Campaign Turns**  
+Use markdown templates to record mission details, battle outcomes, and character developments.
 
 **5. Print**  
 Print your content for use during your game sessions.
